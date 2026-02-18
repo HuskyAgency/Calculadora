@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="calculator" aria-label="Calculator">
+      <header class="calculator-header">
+        <h1>Calculator</h1>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="toggle-track" aria-hidden="true">
+            <span class="toggle-thumb">
+              <svg class="toggle-icon icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+                <path d="M12 2V5M12 19V22M4.93 4.93L7.05 7.05M16.95 16.95L19.07 19.07M2 12H5M19 12H22M4.93 19.07L7.05 16.95M16.95 7.05L19.07 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <svg class="toggle-icon icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20.4 14.5A8.5 8.5 0 1 1 9.5 3.6a7 7 0 1 0 10.9 10.9Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </span>
+        </button>
+      </header>
+
+      <div class="display" id="display" aria-live="polite">0</div>
+
+      <div class="keys" role="group" aria-label="Calculator keys">
+        <button class="btn btn-clear" data-action="clear">C</button>
+        <button class="btn btn-operator" data-action="operator" data-value="/">/</button>
+        <button class="btn btn-operator" data-action="operator" data-value="*">*</button>
+        <button class="btn btn-operator" data-action="operator" data-value="-">-</button>
+
+        <button class="btn" data-action="number" data-value="7">7</button>
+        <button class="btn" data-action="number" data-value="8">8</button>
+        <button class="btn" data-action="number" data-value="9">9</button>
+        <button class="btn btn-operator" data-action="operator" data-value="+">+</button>
+
+        <button class="btn" data-action="number" data-value="4">4</button>
+        <button class="btn" data-action="number" data-value="5">5</button>
+        <button class="btn" data-action="number" data-value="6">6</button>
+        <button class="btn btn-equals" data-action="equals">=</button>
+
+        <button class="btn" data-action="number" data-value="1">1</button>
+        <button class="btn" data-action="number" data-value="2">2</button>
+        <button class="btn" data-action="number" data-value="3">3</button>
+
+        <button class="btn btn-zero" data-action="number" data-value="0">0</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
